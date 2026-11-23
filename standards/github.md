@@ -112,6 +112,12 @@ Should **not** be on GitHub:
     these are defined in the relevant repository template
   - license and README
 
+> [!IMPORTANT]
+> Any new repositories should be private (not public), speak to a member of the
+> [CAF Admins](https://github.com/orgs/Transport-for-the-North/teams/caf-admins) or
+> [GitHub Admins](https://github.com/orgs/Transport-for-the-North/teams/github-admins)
+> teams for more information on publishing a repository/package.
+
 > [!NOTE]
 > Issue and pull request templates and the contributing guide are
 > defined at the organisation level so shouldn't need defining in

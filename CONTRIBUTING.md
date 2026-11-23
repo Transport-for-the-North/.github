@@ -87,6 +87,12 @@ Before creating a new repository:
   - CI checks enabled for linting and tests
   - code review settings
 
+> [!IMPORTANT]
+> Any new repositories should be private (not public), speak to a member of the
+> [CAF Admins](https://github.com/orgs/Transport-for-the-North/teams/caf-admins) or
+> [GitHub Admins](https://github.com/orgs/Transport-for-the-North/teams/github-admins)
+> teams for more information on publishing a repository/package.
+
 > [!NOTE]
 > See [Creating a Repository Standards](standards/github.md#creating-a-repository) for TfN's
 > full setup checklist.

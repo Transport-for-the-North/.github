@@ -130,7 +130,7 @@ documented in a dedicated standards file.
 > [!WARNING]
 > The JavaScript / TypeScript standards have not yet been published on GitHub,
 > contact a TfN staff member if you have any questions before they are published,
-> see #32 for progress.
+> see [Transport-for-the-North/.github#32](https://github.com/Transport-for-the-North/.github/issues/32) for progress.
 
 ## Releases
 

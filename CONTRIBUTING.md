@@ -33,8 +33,6 @@ If you discover a potential security issue (for example an exposed secret or a v
 not open a public issue with sensitive details. Report it privately to repository maintainers so it
 can be investigated and resolved safely.
 
-<!-- REVIEW: Confirm the preferred private reporting route (for example, GitHub Security Advisories or a dedicated contact point). -->
-
 ## Changes & Development
 
 Prior to making any changes, please consider creating an issue to discuss your proposed changes.
@@ -131,7 +129,8 @@ documented in a dedicated standards file.
 
 > [!WARNING]
 > The JavaScript / TypeScript standards have not yet been published on GitHub,
-> contact a TfN staff member if you have any questions before they are published.
+> contact a TfN staff member if you have any questions before they are published,
+> see #32 for progress.
 
 ## Releases
 

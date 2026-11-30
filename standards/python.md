@@ -84,13 +84,23 @@ for more details.
 ### requirements.txt
 
 - Define runtime dependencies in `requirements.txt` files.
-- Pin minimum version or stable ranges to allow for flexibility in creating environments.
+- Pin minimum version (e.g. `pandas>=2.1`) to allow for flexibility in creating environments,
+  other more specific pins should only be used when necessary and a comment should be included
+  to explain the reasoning:
+  - Ranges (e.g. `pandas>=2.1,<3`), only for a released version that is not currently supported.
+  - Specific versions (e.g. `pandas==2.1.1`) should not be used in requirements files, if
+    an absolute list of dependency versions is needed for environment reproducibility
+    use a "lock" file instead e.g. `requirements-lock.txt` or
+    [pylock.toml](https://packaging.python.org/en/latest/specifications/pylock-toml/).
 - Create separate files for development, documentation or optional dependencies, e.g.
   `requirements-dev.txt`, `docs/requirements.txt` or `requirements-{feature}.txt`.
+  - An example of optional dependencies can be seen in
+    [caf.toolkit](https://github.com/Transport-for-the-North/caf.toolkit)
+    where "sparse" is an optional dependency group defined in `requirements_sparse.txt`.
+  - Optional dependencies can be included with `package[optional]>=x.y`,
+    e.g. `caf.toolkit[sparse]>=0.14`.
 - Keep dependency files up to date when adding, removing, or upgrading packages.
 - Link to the requirements files in the dependencies section of [pyproject.toml](#pyprojecttoml).
-- Use `requirements-lock.txt` or [pylock.toml](https://packaging.python.org/en/latest/specifications/pylock-toml/)
-  to create specific dependency lists for environment reproducibility.
 
 > [!TIP]
 > pip supports various definitions of dependencies in the
@@ -149,6 +159,11 @@ MyPy is the primary static type checker, and requires correct and detailed
 [type annotations](https://typing.python.org/en/latest/spec/annotations.html) to work properly.
 Type annotations should be written on all new functions and methods and should be added to
 existing code whenever changes are made.
+
+Many public Python packages, including our CAF packages, include type annotations directly in the
+code **this is the method of type annotation we recommend**. Another method of type annotations
+is using separate [type stubs packages](https://peps.python.org/pep-0561/#stub-only-packages),
+e.g. [pandas-stubs](https://pypi.org/project/pandas-stubs/).
 
 ## Module and Package Structure
 

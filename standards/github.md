@@ -28,8 +28,8 @@ Should be on GitHub:
 
 > [!NOTE]
 > Documentation can include dummy example inputs and outputs to show how processes work,
-> if used these should be completely randomly generated and should not contain any
-> real data.
+> if used these should be completely randomly generated and **should not contain any
+> real data.**
 
 Should **not** be on GitHub:
 
@@ -42,8 +42,8 @@ Should **not** be on GitHub:
 
 > [!IMPORTANT]
 > Repository history should be treated as potentially public and permanent. When a repository is
-> made public, previous commits are also exposed, so do not commit data or restricted content even
-> temporarily in private repositories.
+> made public, previous commits are also exposed, so **do not commit data or restricted content
+> even temporarily in private repositories.**
 
 ## Issues
 

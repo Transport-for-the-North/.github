@@ -165,6 +165,10 @@ code **this is the method of type annotation we recommend**. Another method of t
 is using separate [type stubs packages](https://peps.python.org/pep-0561/#stub-only-packages),
 e.g. [pandas-stubs](https://pypi.org/project/pandas-stubs/).
 
+> [!TIP]
+> Use `mypy --install-types` to automatically detect and install type stubs packages. This
+> is required for mypy to work correctly but also provides additional context within an IDE.
+
 ## Module and Package Structure
 
 - Prefer clear module responsibilities over many very small files.

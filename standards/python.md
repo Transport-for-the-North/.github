@@ -289,8 +289,10 @@ their purpose and usage can be surfaced in generated docs where relevant.
 
 ### Examples Folder
 
-CAF-style Python repositories include an `examples/` folder to hold runnable code examples
-that support user documentation.
+We encourage the inclusion of an `examples/` folder to hold runnable code examples
+that support user documentation, this setup can be seen in our CAF packages and in
+the [cookiecutter-caf](https://github.com/Transport-for-the-North/cookiecutter-caf)
+template (see other [Repository Templates](./github.md#repository-templates)).
 
 - `examples/*.py` lightweight Python scripts should be written to show examples in how to use
   the package code, *these are picked up by Sphinx Gallery and rendered into the docs examples

@@ -132,7 +132,7 @@ helping teams catch issues early and keep codebases maintainable.
 
 ### Ruff
 
-Ruff is the primary linter and formatter, it should be ran on all new code and
+Ruff is the primary linter and formatter, it should be run on all new code and
 any old code should be migrated to ruff when changes are made. Ruff has two key
 functions:
 
@@ -161,7 +161,7 @@ Type annotations should be written on all new functions and methods and should b
 existing code whenever changes are made.
 
 Many public Python packages, including our CAF packages, include type annotations directly in the
-code **this is the method of type annotation we recommend**. Another method of type annotations
+code. **This is the method of type annotation we recommend**. Another method of type annotations
 is using separate [type stubs packages](https://peps.python.org/pep-0561/#stub-only-packages),
 e.g. [pandas-stubs](https://pypi.org/project/pandas-stubs/).
 
@@ -299,8 +299,9 @@ the [cookiecutter-caf](https://github.com/Transport-for-the-North/cookiecutter-c
 template (see other [Repository Templates](./github.md#repository-templates)).
 
 - `examples/*.py` lightweight Python scripts should be written to show examples in how to use
-  the package code, *these are picked up by Sphinx Gallery and rendered into the docs examples
-  pages.*
+  the package code, see [sphinx-gallery documentation](https://sphinx-gallery.github.io/stable/syntax.html)
+  for more information on how to format the Python files to include markdown text. *These files
+  are picked up by Sphinx Gallery and rendered into the docs examples pages.*
 - `examples/GALLERY_HEADER.rst` provides introductory text for the generated examples section.
 
 In the standard Sphinx setup, these examples are included in the built documentation via the

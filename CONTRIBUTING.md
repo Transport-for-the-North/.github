@@ -20,8 +20,8 @@ for guidance.
 ## Feedback & Requests
 
 If you have any feedback or requests on the code, documentation, or anything else, please create a GitHub
-issue. We have created some issue templates to guide you through the information needed for different
-types of suggestions, and opens the discussions for collaboration.
+issue. When creating a new issue consider using our issue templates to guide you through the
+information needed for different types of suggestions.
 
 > [!NOTE]
 > See [Issues Standards](standards/github.md#issues) for TfN's full guidance on creating
@@ -55,7 +55,7 @@ For smaller pieces of work, such as a bug fix, a normal pull request can be made
 
 Before requesting review, complete the relevant local validation for your change:
 
-- run formatting and linting checks
+- run formatting and linting checks (see relevant language coding standards)
 - run type checks (where used by the repository)
 - run relevant tests
 - test building documentation when docs or docstrings are changed
